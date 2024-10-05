@@ -182,6 +182,9 @@ Now create a CMake file for building the application, it could look similar like
 cmake_minimum_required (VERSION 3.13)
 
 set (CMAKE_CXX_FLAGS "-g -std=c++0x")
+set (CMAKE_CXX_STANDARD 17)
+set (CMAKE_CXX_STANDARD_REQUIRED ON)
+set (CMAKE_CXX_EXTENSIONS OFF)
 
 find_package (vsomeip3 3.4.10 REQUIRED)
 find_package( Boost 1.55 COMPONENTS system thread log REQUIRED )
