@@ -199,7 +199,7 @@ Go ahead as usual (create build directory, run CMake and build). Then start it (
 ```bash
 <.>/vsomeip/test_example$ cmake -Bbuild -DCMAKE_INSTALL_PREFIX=../../install_folder -DCMAKE_PREFIX_PATH=../../install_folder .
 <.>/vsomeip/test_example$ cmake --build build/
-<.>/vsomeip/test_example$ LD_LIBRARY_PATH=../../install_folder/lib/:$PWD/build/ ./build/service-example
+<.>/vsomeip/test_example$ LD_LIBRARY_PATH=../../install_folder/lib/:$PWD/build/ ./build/service-example or set PATH=../../install_folder/lib;%CD%\build;%PATH% and then ./build/service-example.exe
 ```
 
 You should get the following output (or similar) on the console:
